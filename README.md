@@ -5,7 +5,7 @@ Bu projenin amacı, beyin tümörü türlerini MRI görüntülerinden otomatik o
 Model, glioma, meningioma, pituitary tümörleri ve tümör içermeyen beyin MR görüntülerini ayırt edebilmektedir.  
 
 ## Veri Seti Hakkında
-- Kullanılan veri seti: [Brain Tumor MRI Dataset - Kaggle](https://www.kaggle.com/navoneel/brain-mri-images-for-brain-tumor-detection)
+- Kullanılan veri seti: [Brain Tumor MRI Dataset - Kaggle](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset)
 - Toplam veri: 3264 adet MRI görüntüsü
 - Sınıflar:
   - Glioma Tumor
